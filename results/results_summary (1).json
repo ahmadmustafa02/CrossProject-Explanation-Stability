@@ -1,0 +1,123 @@
+{
+  "scope": "ML + DL comparison (LLM deferred to future work)",
+  "n_projects": 9,
+  "n_seeds": 5,
+  "k_top": 5,
+  "alpha": 0.05,
+  "prediction_agreement": {
+    "passed": true,
+    "agreement_fraction": 0.9526127049180326
+  },
+  "performance": {
+    "ml_mean_within_mcc": 0.1889820664393602,
+    "dl_mean_within_mcc": 0.16949858398576928,
+    "ml_mean_cross_mcc": 0.004563487960733575,
+    "dl_mean_cross_mcc": 0.04985750521617633
+  },
+  "stability": {
+    "ml_within_mean_jaccard": 0.45337915234822446,
+    "dl_within_mean_jaccard": 0.42501768563624237,
+    "ml_cross_mean_jaccard": 0.22827645231589902,
+    "dl_cross_mean_jaccard": 0.2654280103434816
+  },
+  "hypotheses": {
+    "H1_ML": {
+      "paradigm": "ML",
+      "n_pairs": 72,
+      "mean_stability_drop_norm": 0.49008924593152314,
+      "mean_performance_drop_norm": 0.8403088109784995,
+      "wilcoxon_statistic": 282.0,
+      "p_value_two_sided": 6.9857139387007e-09,
+      "p_value_one_sided": 0.999999996507143,
+      "effect_size_a12": 0.061921296296296294,
+      "h1_supported": "False"
+    },
+    "H1_DL": {
+      "paradigm": "DL",
+      "n_pairs": 72,
+      "mean_stability_drop_norm": 0.3567557557893447,
+      "mean_performance_drop_norm": 0.5724971253855418,
+      "wilcoxon_statistic": 648.0,
+      "p_value_two_sided": 0.0001859419757417253,
+      "p_value_one_sided": 0.9999070290121291,
+      "effect_size_a12": 0.34162808641975306,
+      "h1_supported": "False"
+    },
+    "H2": {
+      "n_pairs": 8257,
+      "mean_jaccard_ml": 0.4001636418161791,
+      "mean_jaccard_dl": 0.38728981278030566,
+      "mean_spearman_ml": 0.38579402541996566,
+      "mean_spearman_dl": 0.41579412023457096,
+      "wilcoxon_jaccard_stat": 12540933.5,
+      "wilcoxon_jaccard_p": 1.4834300360596611e-05,
+      "a12_jaccard": 0.4944441208635935,
+      "wilcoxon_spearman_stat": 13817927.0,
+      "wilcoxon_spearman_p": 1.2241458954127246e-41,
+      "a12_spearman": 0.444669705934237
+    },
+    "H3_ML": {
+      "paradigm": "ML",
+      "n_ordered_pairs": 72,
+      "n_unique_pairs": 36,
+      "rho_ordered": -0.02065039167877721,
+      "p_ordered": 0.8632991453477581,
+      "rho_unique": 0.0453024453024453,
+      "p_unique": 0.7930466225506324,
+      "h3_supported_ordered": "False",
+      "h3_supported_unique": "False"
+    },
+    "H3_DL": {
+      "paradigm": "DL",
+      "n_ordered_pairs": 72,
+      "n_unique_pairs": 36,
+      "rho_ordered": 0.06632571283744332,
+      "p_ordered": 0.5798849593774276,
+      "rho_unique": 0.12947232947232948,
+      "p_unique": 0.4516936944475176,
+      "h3_supported_ordered": "False",
+      "h3_supported_unique": "False"
+    },
+    "H4": {
+      "rho": 0.45,
+      "p": 0.22421610749233659,
+      "supported": true,
+      "n_dl_better_perf": 3,
+      "n_dl_better_stab": 7
+    }
+  },
+  "primary_tests_holm_bonferroni": [
+    {
+      "label": "H1 (ML): stability > performance degradation",
+      "p_raw": 0.999999996507143,
+      "a12": 0.061921296296296294,
+      "n": 72,
+      "p_corrected": 1.0,
+      "significant": false
+    },
+    {
+      "label": "H1 (DL): stability > performance degradation",
+      "p_raw": 0.9999070290121291,
+      "a12": 0.34162808641975306,
+      "n": 72,
+      "p_corrected": 1.0,
+      "significant": false
+    },
+    {
+      "label": "H2 (Jaccard): ML vs DL stability",
+      "p_raw": 1.4834300360596611e-05,
+      "a12": 0.4944441208635935,
+      "n": 8257,
+      "p_corrected": 4.450290108178983e-05,
+      "significant": true
+    },
+    {
+      "label": "H2 (Spearman): ML vs DL stability",
+      "p_raw": 1.2241458954127246e-41,
+      "a12": 0.444669705934237,
+      "n": 8257,
+      "p_corrected": 4.896583581650899e-41,
+      "significant": true
+    }
+  ]
+}

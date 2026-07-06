@@ -1,0 +1,168 @@
+{
+  "passed": true,
+  "agreement_fraction": 1.0,
+  "threshold": 0.8,
+  "details": [
+    {
+      "target_project": "tcpdump",
+      "instance_id": "1.5054309059471134e+38",
+      "n_records": 2,
+      "majority_label": 1,
+      "group_agreement_fraction": 1.0
+    },
+    {
+      "target_project": "tcpdump",
+      "instance_id": "1.5979743812004264e+38",
+      "n_records": 2,
+      "majority_label": 1,
+      "group_agreement_fraction": 1.0
+    },
+    {
+      "target_project": "tcpdump",
+      "instance_id": "1.754495311268401e+38",
+      "n_records": 2,
+      "majority_label": 1,
+      "group_agreement_fraction": 1.0
+    },
+    {
+      "target_project": "tcpdump",
+      "instance_id": "1.7704937349915783e+38",
+      "n_records": 2,
+      "majority_label": 1,
+      "group_agreement_fraction": 1.0
+    },
+    {
+      "target_project": "tcpdump",
+      "instance_id": "2.0133392305679037e+38",
+      "n_records": 2,
+      "majority_label": 1,
+      "group_agreement_fraction": 1.0
+    },
+    {
+      "target_project": "tcpdump",
+      "instance_id": "2.445951649746976e+38",
+      "n_records": 2,
+      "majority_label": 1,
+      "group_agreement_fraction": 1.0
+    },
+    {
+      "target_project": "tcpdump",
+      "instance_id": "2.480937949100116e+38",
+      "n_records": 2,
+      "majority_label": 1,
+      "group_agreement_fraction": 1.0
+    },
+    {
+      "target_project": "tcpdump",
+      "instance_id": "2.6331072927162108e+35",
+      "n_records": 2,
+      "majority_label": 1,
+      "group_agreement_fraction": 1.0
+    },
+    {
+      "target_project": "tcpdump",
+      "instance_id": "2.6668178057649496e+38",
+      "n_records": 2,
+      "majority_label": 1,
+      "group_agreement_fraction": 1.0
+    },
+    {
+      "target_project": "tcpdump",
+      "instance_id": "2.902051766607665e+38",
+      "n_records": 2,
+      "majority_label": 1,
+      "group_agreement_fraction": 1.0
+    },
+    {
+      "target_project": "tcpdump",
+      "instance_id": "4.7824677361513335e+37",
+      "n_records": 2,
+      "majority_label": 1,
+      "group_agreement_fraction": 1.0
+    },
+    {
+      "target_project": "tcpdump",
+      "instance_id": "9.255327001430506e+37",
+      "n_records": 2,
+      "majority_label": 1,
+      "group_agreement_fraction": 1.0
+    },
+    {
+      "target_project": "vim",
+      "instance_id": "1.3596921123950365e+38",
+      "n_records": 2,
+      "majority_label": 1,
+      "group_agreement_fraction": 1.0
+    },
+    {
+      "target_project": "vim",
+      "instance_id": "1.3818243420621576e+37",
+      "n_records": 2,
+      "majority_label": 1,
+      "group_agreement_fraction": 1.0
+    },
+    {
+      "target_project": "vim",
+      "instance_id": "1.6780432987872713e+38",
+      "n_records": 2,
+      "majority_label": 1,
+      "group_agreement_fraction": 1.0
+    },
+    {
+      "target_project": "vim",
+      "instance_id": "1.7078501586679896e+38",
+      "n_records": 4,
+      "majority_label": 1,
+      "group_agreement_fraction": 1.0
+    },
+    {
+      "target_project": "vim",
+      "instance_id": "1.795321198124386e+38",
+      "n_records": 2,
+      "majority_label": 1,
+      "group_agreement_fraction": 1.0
+    },
+    {
+      "target_project": "vim",
+      "instance_id": "2.2155866540903553e+38",
+      "n_records": 2,
+      "majority_label": 1,
+      "group_agreement_fraction": 1.0
+    },
+    {
+      "target_project": "vim",
+      "instance_id": "2.8663069904321778e+38",
+      "n_records": 2,
+      "majority_label": 1,
+      "group_agreement_fraction": 1.0
+    },
+    {
+      "target_project": "vim",
+      "instance_id": "4.54167592328903e+37",
+      "n_records": 2,
+      "majority_label": 1,
+      "group_agreement_fraction": 1.0
+    },
+    {
+      "target_project": "vim",
+      "instance_id": "5.09632154492214e+37",
+      "n_records": 2,
+      "majority_label": 1,
+      "group_agreement_fraction": 1.0
+    },
+    {
+      "target_project": "vim",
+      "instance_id": "6.575490991883825e+37",
+      "n_records": 2,
+      "majority_label": 1,
+      "group_agreement_fraction": 1.0
+    },
+    {
+      "target_project": "vim",
+      "instance_id": "9.449477918625974e+37",
+      "n_records": 2,
+      "majority_label": 1,
+      "group_agreement_fraction": 1.0
+    }
+  ]
+}

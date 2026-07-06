@@ -1,0 +1,70 @@
+{
+  "locked_strategy": "neutral_line",
+  "rationale": "NEUTRAL_LINE's filler token (';') is out-of-vocabulary for the fitted model, contributing exactly zero new TF-IDF signal - a pure removal-only perturbation. SPECIAL_TOKEN's filler ('[MASK]') contains bracket tokens ('[', ']') that ARE in-vocabulary (common in C array/index syntax), so it can inject spurious in-vocabulary signal depending on a project's coding style - not a clean removal-only perturbation. Criterion 1 (decisive) favors NEUTRAL_LINE. Non-degeneracy rates were comparable between strategies (criterion 2: not disqualifying for either), and cross-strategy agreement was consistently high (criterion 3: both strategies broadly agree on which lines matter, but NEUTRAL_LINE remains the methodologically cleaner choice).",
+  "criterion_1_filler_vocabulary_membership": {
+    "neutral_line_filler_tokens_in_vocab": {
+      ";": false
+    },
+    "special_token_filler_tokens_in_vocab": {
+      "[": true,
+      "MASK": false,
+      "]": true
+    },
+    "neutral_line_is_clean": true,
+    "special_token_is_clean": false
+  },
+  "criterion_2_and_3_per_instance": [
+    {
+      "instance_id": "1.7410253334680863e+38",
+      "n_lines": 37,
+      "nondegeneracy_rate_neutral_line": 0.43243243243243246,
+      "nondegeneracy_rate_special_token": 0.35135135135135137,
+      "spearman_agreement": 0.8061661159558245,
+      "max_abs_importance_neutral_line": 0.22584009692814044,
+      "max_abs_importance_special_token": 0.22584009692814044
+    },
+    {
+      "instance_id": "2.5569420443603392e+38",
+      "n_lines": 50,
+      "nondegeneracy_rate_neutral_line": 0.6,
+      "nondegeneracy_rate_special_token": 0.64,
+      "spearman_agreement": 0.8683611506145897,
+      "max_abs_importance_neutral_line": 0.25650766107187795,
+      "max_abs_importance_special_token": 0.25650766107187795
+    },
+    {
+      "instance_id": "1.4090726507636822e+38",
+      "n_lines": 14,
+      "nondegeneracy_rate_neutral_line": 0.35714285714285715,
+      "nondegeneracy_rate_special_token": 0.42857142857142855,
+      "spearman_agreement": 0.921879171095044,
+      "max_abs_importance_neutral_line": 0.8341368844097925,
+      "max_abs_importance_special_token": 0.8341368844097925
+    },
+    {
+      "instance_id": "3.2220734904674616e+38",
+      "n_lines": 26,
+      "nondegeneracy_rate_neutral_line": 0.34615384615384615,
+      "nondegeneracy_rate_special_token": 0.19230769230769232,
+      "spearman_agreement": 0.7593875791109211,
+      "max_abs_importance_neutral_line": 0.38346791384033097,
+      "max_abs_importance_special_token": 0.2884825050660922
+    },
+    {
+      "instance_id": "6.1371833066628255e+37",
+      "n_lines": 31,
+      "nondegeneracy_rate_neutral_line": 0.7419354838709677,
+      "nondegeneracy_rate_special_token": 0.8064516129032258,
+      "spearman_agreement": 0.9636287407909006,
+      "max_abs_importance_neutral_line": 0.4826353903265046,
+      "max_abs_importance_special_token": 0.3429140261082977
+    }
+  ],
+  "criterion_2_mean_nondegeneracy_rate": {
+    "neutral_line": 0.4955329239200207,
+    "special_token": 0.4837364170267396
+  },
+  "criterion_3_mean_spearman_agreement": 0.8638845515134561,
+  "evaluation_project": "tcpdump",
+  "n_eval_instances": 5
+}

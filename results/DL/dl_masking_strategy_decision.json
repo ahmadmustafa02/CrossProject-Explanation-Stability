@@ -1,0 +1,64 @@
+{
+  "locked_strategy": "special_token",
+  "rationale": "SPECIAL_TOKEN (<mask>) is the token CodeBERT was pretrained to predict at masked positions during its MLM objective \u2014 by structural definition in-distribution for this model. NEUTRAL_LINE ('; ') maps to ordinary BPE subword IDs with no special structural role during pretraining. Criterion 1 (decisive) favours SPECIAL_TOKEN. This is the inverse of the ML masking decision: for ML (RF/TF-IDF), SPECIAL_TOKEN's rationale explicitly did NOT apply since that model had no MLM pretraining; for DL (CodeBERT), it does.",
+  "criterion_1_in_distribution": {
+    "special_token_filler": "<mask>",
+    "special_token_is_in_distribution": true,
+    "neutral_line_filler": "; ",
+    "neutral_line_is_in_distribution": false
+  },
+  "criterion_2_and_3_per_instance": [
+    {
+      "instance_id": "1.7410253334680863e+38",
+      "n_lines": 37,
+      "nondegeneracy_SPECIAL_TOKEN": 0.8648648648648649,
+      "nondegeneracy_NEUTRAL_LINE": 0.8918918918918919,
+      "spearman_agreement": 0.7662253929489744,
+      "max_abs_SPECIAL_TOKEN": 0.02939152717590332,
+      "max_abs_NEUTRAL_LINE": 0.019912272691726685
+    },
+    {
+      "instance_id": "2.5569420443603392e+38",
+      "n_lines": 50,
+      "nondegeneracy_SPECIAL_TOKEN": 0.7,
+      "nondegeneracy_NEUTRAL_LINE": 0.7,
+      "spearman_agreement": 0.6839871699975326,
+      "max_abs_SPECIAL_TOKEN": 0.010078758001327515,
+      "max_abs_NEUTRAL_LINE": 0.010093331336975098
+    },
+    {
+      "instance_id": "1.4090726507636822e+38",
+      "n_lines": 14,
+      "nondegeneracy_SPECIAL_TOKEN": 1.0,
+      "nondegeneracy_NEUTRAL_LINE": 1.0,
+      "spearman_agreement": 0.8989010989010989,
+      "max_abs_SPECIAL_TOKEN": 0.03706204891204834,
+      "max_abs_NEUTRAL_LINE": 0.043186336755752563
+    },
+    {
+      "instance_id": "3.2220734904674616e+38",
+      "n_lines": 26,
+      "nondegeneracy_SPECIAL_TOKEN": 1.0,
+      "nondegeneracy_NEUTRAL_LINE": 1.0,
+      "spearman_agreement": 0.5849572649572649,
+      "max_abs_SPECIAL_TOKEN": 0.0434909462928772,
+      "max_abs_NEUTRAL_LINE": 0.04569727182388306
+    },
+    {
+      "instance_id": "6.1371833066628255e+37",
+      "n_lines": 31,
+      "nondegeneracy_SPECIAL_TOKEN": 1.0,
+      "nondegeneracy_NEUTRAL_LINE": 1.0,
+      "spearman_agreement": 0.5754032258064516,
+      "max_abs_SPECIAL_TOKEN": 0.019796788692474365,
+      "max_abs_NEUTRAL_LINE": 0.021473467350006104
+    }
+  ],
+  "criterion_2_mean_nondegeneracy": {
+    "special_token": 0.912972972972973,
+    "neutral_line": 0.9183783783783784
+  },
+  "criterion_3_mean_spearman_agreement": 0.7018948305222645,
+  "evaluation_project": "tcpdump",
+  "n_eval_instances": 5
+}

@@ -1,0 +1,362 @@
+[
+  {
+    "source_project": "linux",
+    "seed": 0,
+    "n_train_instances": 11018,
+    "n_positive_predictions": 4,
+    "n_total_predictions": 50,
+    "mean_score": 0.1361065074144752
+  },
+  {
+    "source_project": "linux",
+    "seed": 1,
+    "n_train_instances": 11018,
+    "n_positive_predictions": 6,
+    "n_total_predictions": 50,
+    "mean_score": 0.14413981170728818
+  },
+  {
+    "source_project": "linux",
+    "seed": 2,
+    "n_train_instances": 11018,
+    "n_positive_predictions": 2,
+    "n_total_predictions": 50,
+    "mean_score": 0.10589611774566063
+  },
+  {
+    "source_project": "linux",
+    "seed": 3,
+    "n_train_instances": 11018,
+    "n_positive_predictions": 6,
+    "n_total_predictions": 50,
+    "mean_score": 0.16695344439478832
+  },
+  {
+    "source_project": "linux",
+    "seed": 4,
+    "n_train_instances": 11018,
+    "n_positive_predictions": 3,
+    "n_total_predictions": 50,
+    "mean_score": 0.12181383151472408
+  },
+  {
+    "source_project": "ImageMagick",
+    "seed": 0,
+    "n_train_instances": 4013,
+    "n_positive_predictions": 3,
+    "n_total_predictions": 50,
+    "mean_score": 0.08490126920625927
+  },
+  {
+    "source_project": "ImageMagick",
+    "seed": 1,
+    "n_train_instances": 4013,
+    "n_positive_predictions": 1,
+    "n_total_predictions": 50,
+    "mean_score": 0.053781417251832296
+  },
+  {
+    "source_project": "ImageMagick",
+    "seed": 2,
+    "n_train_instances": 4013,
+    "n_positive_predictions": 6,
+    "n_total_predictions": 50,
+    "mean_score": 0.16308138928272028
+  },
+  {
+    "source_project": "ImageMagick",
+    "seed": 3,
+    "n_train_instances": 4013,
+    "n_positive_predictions": 4,
+    "n_total_predictions": 50,
+    "mean_score": 0.10512728526536691
+  },
+  {
+    "source_project": "ImageMagick",
+    "seed": 4,
+    "n_train_instances": 4013,
+    "n_positive_predictions": 4,
+    "n_total_predictions": 50,
+    "mean_score": 0.11970909544974527
+  },
+  {
+    "source_project": "Chrome",
+    "seed": 0,
+    "n_train_instances": 2297,
+    "n_positive_predictions": 5,
+    "n_total_predictions": 50,
+    "mean_score": 0.19390263576163685
+  },
+  {
+    "source_project": "Chrome",
+    "seed": 1,
+    "n_train_instances": 2297,
+    "n_positive_predictions": 9,
+    "n_total_predictions": 50,
+    "mean_score": 0.2157683380104714
+  },
+  {
+    "source_project": "Chrome",
+    "seed": 2,
+    "n_train_instances": 2297,
+    "n_positive_predictions": 7,
+    "n_total_predictions": 50,
+    "mean_score": 0.21243615855200715
+  },
+  {
+    "source_project": "Chrome",
+    "seed": 3,
+    "n_train_instances": 2297,
+    "n_positive_predictions": 2,
+    "n_total_predictions": 50,
+    "mean_score": 0.15694290385933252
+  },
+  {
+    "source_project": "Chrome",
+    "seed": 4,
+    "n_train_instances": 2297,
+    "n_positive_predictions": 5,
+    "n_total_predictions": 50,
+    "mean_score": 0.1782334682127879
+  },
+  {
+    "source_project": "tensorflow",
+    "seed": 0,
+    "n_train_instances": 2174,
+    "n_positive_predictions": 5,
+    "n_total_predictions": 50,
+    "mean_score": 0.1412523937362625
+  },
+  {
+    "source_project": "tensorflow",
+    "seed": 1,
+    "n_train_instances": 2174,
+    "n_positive_predictions": 3,
+    "n_total_predictions": 50,
+    "mean_score": 0.10298457821392548
+  },
+  {
+    "source_project": "tensorflow",
+    "seed": 2,
+    "n_train_instances": 2174,
+    "n_positive_predictions": 2,
+    "n_total_predictions": 50,
+    "mean_score": 0.09671859621936975
+  },
+  {
+    "source_project": "tensorflow",
+    "seed": 3,
+    "n_train_instances": 2174,
+    "n_positive_predictions": 5,
+    "n_total_predictions": 50,
+    "mean_score": 0.14270268621559945
+  },
+  {
+    "source_project": "tensorflow",
+    "seed": 4,
+    "n_train_instances": 2174,
+    "n_positive_predictions": 5,
+    "n_total_predictions": 50,
+    "mean_score": 0.13482081032629314
+  },
+  {
+    "source_project": "php-src",
+    "seed": 0,
+    "n_train_instances": 1928,
+    "n_positive_predictions": 10,
+    "n_total_predictions": 50,
+    "mean_score": 0.19448279787086253
+  },
+  {
+    "source_project": "php-src",
+    "seed": 1,
+    "n_train_instances": 1928,
+    "n_positive_predictions": 3,
+    "n_total_predictions": 50,
+    "mean_score": 0.11222610041841911
+  },
+  {
+    "source_project": "php-src",
+    "seed": 2,
+    "n_train_instances": 1928,
+    "n_positive_predictions": 3,
+    "n_total_predictions": 50,
+    "mean_score": 0.11154463093369317
+  },
+  {
+    "source_project": "php-src",
+    "seed": 3,
+    "n_train_instances": 1928,
+    "n_positive_predictions": 5,
+    "n_total_predictions": 50,
+    "mean_score": 0.12622383591092698
+  },
+  {
+    "source_project": "php-src",
+    "seed": 4,
+    "n_train_instances": 1928,
+    "n_positive_predictions": 6,
+    "n_total_predictions": 50,
+    "mean_score": 0.14816959290709816
+  },
+  {
+    "source_project": "qemu",
+    "seed": 0,
+    "n_train_instances": 1312,
+    "n_positive_predictions": 5,
+    "n_total_predictions": 50,
+    "mean_score": 0.149807445676248
+  },
+  {
+    "source_project": "qemu",
+    "seed": 1,
+    "n_train_instances": 1312,
+    "n_positive_predictions": 7,
+    "n_total_predictions": 50,
+    "mean_score": 0.1715334598935691
+  },
+  {
+    "source_project": "qemu",
+    "seed": 2,
+    "n_train_instances": 1312,
+    "n_positive_predictions": 0,
+    "n_total_predictions": 50,
+    "mean_score": 0.08693596739987212
+  },
+  {
+    "source_project": "qemu",
+    "seed": 3,
+    "n_train_instances": 1312,
+    "n_positive_predictions": 5,
+    "n_total_predictions": 50,
+    "mean_score": 0.13690495627530852
+  },
+  {
+    "source_project": "qemu",
+    "seed": 4,
+    "n_train_instances": 1312,
+    "n_positive_predictions": 8,
+    "n_total_predictions": 50,
+    "mean_score": 0.18566421029721383
+  },
+  {
+    "source_project": "openssl",
+    "seed": 0,
+    "n_train_instances": 1056,
+    "n_positive_predictions": 6,
+    "n_total_predictions": 50,
+    "mean_score": 0.1585520365916003
+  },
+  {
+    "source_project": "openssl",
+    "seed": 1,
+    "n_train_instances": 1056,
+    "n_positive_predictions": 9,
+    "n_total_predictions": 50,
+    "mean_score": 0.16960758146176147
+  },
+  {
+    "source_project": "openssl",
+    "seed": 2,
+    "n_train_instances": 1056,
+    "n_positive_predictions": 4,
+    "n_total_predictions": 50,
+    "mean_score": 0.10639763872689756
+  },
+  {
+    "source_project": "openssl",
+    "seed": 3,
+    "n_train_instances": 1056,
+    "n_positive_predictions": 6,
+    "n_total_predictions": 50,
+    "mean_score": 0.14304503626320877
+  },
+  {
+    "source_project": "openssl",
+    "seed": 4,
+    "n_train_instances": 1056,
+    "n_positive_predictions": 3,
+    "n_total_predictions": 50,
+    "mean_score": 0.11694651191801743
+  },
+  {
+    "source_project": "vim",
+    "seed": 0,
+    "n_train_instances": 933,
+    "n_positive_predictions": 5,
+    "n_total_predictions": 50,
+    "mean_score": 0.10001007371911694
+  },
+  {
+    "source_project": "vim",
+    "seed": 1,
+    "n_train_instances": 933,
+    "n_positive_predictions": 4,
+    "n_total_predictions": 50,
+    "mean_score": 0.12023514269776761
+  },
+  {
+    "source_project": "vim",
+    "seed": 2,
+    "n_train_instances": 933,
+    "n_positive_predictions": 4,
+    "n_total_predictions": 50,
+    "mean_score": 0.1192048371208246
+  },
+  {
+    "source_project": "vim",
+    "seed": 3,
+    "n_train_instances": 933,
+    "n_positive_predictions": 5,
+    "n_total_predictions": 50,
+    "mean_score": 0.11957268422456671
+  },
+  {
+    "source_project": "vim",
+    "seed": 4,
+    "n_train_instances": 933,
+    "n_positive_predictions": 5,
+    "n_total_predictions": 50,
+    "mean_score": 0.12086089876618213
+  },
+  {
+    "source_project": "tcpdump",
+    "seed": 0,
+    "n_train_instances": 506,
+    "n_positive_predictions": 9,
+    "n_total_predictions": 50,
+    "mean_score": 0.19281228729245148
+  },
+  {
+    "source_project": "tcpdump",
+    "seed": 1,
+    "n_train_instances": 506,
+    "n_positive_predictions": 8,
+    "n_total_predictions": 50,
+    "mean_score": 0.2288539538942128
+  },
+  {
+    "source_project": "tcpdump",
+    "seed": 2,
+    "n_train_instances": 506,
+    "n_positive_predictions": 8,
+    "n_total_predictions": 50,
+    "mean_score": 0.19566203392155782
+  },
+  {
+    "source_project": "tcpdump",
+    "seed": 3,
+    "n_train_instances": 506,
+    "n_positive_predictions": 8,
+    "n_total_predictions": 50,
+    "mean_score": 0.1819392422746158
+  },
+  {
+    "source_project": "tcpdump",
+    "seed": 4,
+    "n_train_instances": 506,
+    "n_positive_predictions": 10,
+    "n_total_predictions": 50,
+    "mean_score": 0.22966964157499759
+  }
+]
