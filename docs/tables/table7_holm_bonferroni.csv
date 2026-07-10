@@ -1,0 +1,5 @@
+label,p_raw,a12,n,p_corrected,significant
+H1 (ML): stability > performance degradation,1.0,0.061921,72,1.0,False
+H1 (DL): stability > performance degradation,0.999907,0.341628,72,1.0,False
+H2 (Jaccard): ML vs DL stability,1.5e-05,0.494444,8257,4.5e-05,True
+H2 (Spearman): ML vs DL stability,0.0,0.44467,8257,0.0,True

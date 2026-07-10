@@ -1,0 +1,5 @@
+comparison,a12
+H1 (ML),0.0619
+H1 (DL),0.3416
+H2 (Jaccard),0.4944
+H2 (Spearman),0.4447

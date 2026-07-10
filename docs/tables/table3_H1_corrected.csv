@@ -1,0 +1,3 @@
+paradigm,n_pairs,mean_stability_drop_norm,mean_performance_drop_norm,wilcoxon_p_two_sided,a12,h1_supported
+ML,72,0.4901,0.8403,0.0,0.0619,False
+DL,72,0.3568,0.5725,0.0002,0.3416,False
