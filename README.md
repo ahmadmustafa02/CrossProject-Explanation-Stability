@@ -162,9 +162,8 @@ Full table: [`docs/tables/table1_axis1_within_project_performance.csv`](docs/tab
 ### Explanation stability summary (Axis 2)
 
 | Paradigm | Within mean Jaccard | Cross mean Jaccard |
-|----------|--------------------|--------------------|
-| ML | 0.449 | 0.222 |
-| DL | 0.425 | 0.262 |
+| ML | 0.453 | 0.228 |
+| DL | 0.425 | 0.265 |
 
 Full 9×9 matrix: [`results/axis2_table.csv`](results/axis2_table.csv)
 
