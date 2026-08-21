@@ -1,0 +1,12 @@
+{
+  "done_keys": [
+    "linux:1012",
+    "linux:1022",
+    "linux:1030"
+  ],
+  "n_done": 3,
+  "last_key": "linux:1030",
+  "model": "openai/gpt-oss-20b",
+  "smoke_only": true,
+  "updated_utc": "2026-08-21T01:48:40Z"
+}

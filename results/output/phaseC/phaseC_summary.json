@@ -1,0 +1,115 @@
+{
+  "n_complete": 100,
+  "model": "openai/gpt-oss-20b",
+  "project_counts": {
+    "linux": 85,
+    "php-src": 15
+  },
+  "gold_counts": {
+    "linux:0": 52,
+    "linux:1": 33,
+    "php-src:0": 5,
+    "php-src:1": 10
+  },
+  "llm_agree": 76,
+  "both_correct": 55,
+  "retrieval_fixes_baseline": 10,
+  "retrieval_breaks_baseline": 14,
+  "net_retrieval": -4,
+  "ml_join": {
+    "paradigm": "ML",
+    "n_llm_ids": 100,
+    "n_matched_ids": 100,
+    "n_unmatched_ids": 0,
+    "n_seed_rows": 500,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "unmatched_keys": []
+  },
+  "dl_join": {
+    "paradigm": "DL",
+    "n_llm_ids": 100,
+    "n_matched_ids": 100,
+    "n_unmatched_ids": 0,
+    "n_seed_rows": 500,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "unmatched_keys": []
+  },
+  "headline": {
+    "LLM baseline (no CWE)": {
+      "n": 100,
+      "mcc": 0.3570291828186571,
+      "f1": 0.5753424657534246,
+      "precision": 0.7,
+      "recall": 0.4883720930232558,
+      "accuracy": 0.69,
+      "tp": 21,
+      "fp": 9,
+      "tn": 48,
+      "fn": 22
+    },
+    "LLM + CWE retrieval": {
+      "n": 100,
+      "mcc": 0.2681200799528715,
+      "f1": 0.5070422535211268,
+      "precision": 0.6428571428571429,
+      "recall": 0.4186046511627907,
+      "accuracy": 0.65,
+      "tp": 18,
+      "fp": 10,
+      "tn": 47,
+      "fn": 25
+    },
+    "Paper ML (TF-IDF+RF) mean-over-seeds": {
+      "n": 100,
+      "mcc": 0.24015615199134754,
+      "f1": 0.1775053962380512,
+      "precision": 1.0,
+      "recall": 0.09767441860465116,
+      "accuracy": 0.612
+    },
+    "Paper ML (TF-IDF+RF) majority-vote": {
+      "n": 100,
+      "mcc": 0.26413527189768715,
+      "f1": 0.20833333333333334,
+      "precision": 1.0,
+      "recall": 0.11627906976744186,
+      "accuracy": 0.62,
+      "tp": 5,
+      "fp": 0,
+      "tn": 57,
+      "fn": 38
+    },
+    "Paper DL (CodeBERT) mean-over-seeds": {
+      "n": 100,
+      "mcc": 0.5959613848363888,
+      "f1": 0.682230476576394,
+      "precision": 0.9578801054018445,
+      "recall": 0.530232558139535,
+      "accuracy": 0.788
+    },
+    "Paper DL (CodeBERT) majority-vote": {
+      "n": 100,
+      "mcc": 0.5997015632542102,
+      "f1": 0.6865671641791045,
+      "precision": 0.9583333333333334,
+      "recall": 0.5348837209302325,
+      "accuracy": 0.79,
+      "tp": 23,
+      "fp": 1,
+      "tn": 56,
+      "fn": 20
+    }
+  }
+}
